@@ -1,0 +1,11 @@
+D:\VS\Будильник\Будильник\bin\Debug\alarm.wav
+D:\VS\Будильник\Будильник\bin\Debug\Будильник.exe.config
+D:\VS\Будильник\Будильник\bin\Debug\Будильник.exe
+D:\VS\Будильник\Будильник\bin\Debug\Будильник.pdb
+D:\VS\Будильник\Будильник\obj\Debug\Будильник.csproj.AssemblyReference.cache
+D:\VS\Будильник\Будильник\obj\Debug\Будильник.AlarmForm.resources
+D:\VS\Будильник\Будильник\obj\Debug\Будильник.Properties.Resources.resources
+D:\VS\Будильник\Будильник\obj\Debug\Будильник.csproj.GenerateResource.cache
+D:\VS\Будильник\Будильник\obj\Debug\Будильник.csproj.CoreCompileInputs.cache
+D:\VS\Будильник\Будильник\obj\Debug\Будильник.exe
+D:\VS\Будильник\Будильник\obj\Debug\Будильник.pdb
